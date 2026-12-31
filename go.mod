@@ -1,6 +1,6 @@
 module github.com/debfx/runjail
 
-go 1.18
+go 1.25.0
 
 require (
 	github.com/coreos/go-systemd/v22 v22.5.0
@@ -21,5 +21,5 @@ require (
 require (
 	github.com/vishvananda/netns v0.0.5 // indirect
 	golang.org/x/net v0.35.0 // indirect
-	golang.org/x/text v0.22.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
